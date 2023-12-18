@@ -63,3 +63,15 @@ Además de las habilidades técnicas, se hace hincapié en competencias como tra
 
 Los graduados en DAM tienen acceso a un amplio espectro de oportunidades laborales, desde trabajar como desarrolladores de software en empresas de tecnología hasta emprender su propio camino como freelance. La demanda de profesionales capacitados en desarrollo de aplicaciones sigue en aumento, lo que garantiza oportunidades en el mercado laboral.
 
+## Salidas laborales 
+Las salidas laborales y sueldos para quienes completan un Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) pueden variar según la región y la experiencia individual. Aquí hay una tabla general con algunas de las salidas laborales comunes y rangos de sueldos aproximados:
+
+| Salida Laboral              | Descripción                                | Sueldo (aproximado)     | Cantidad de personas trabajando |
+|-----------------------------|--------------------------------------------|-------------------------|---------------------------------|
+| Desarrollador de Software   | Creación y mantenimiento de aplicaciones   | €25,000 - €40,000 al año | Variado                         |
+| Programador Web             | Desarrollo y mantenimiento de sitios web   | €20,000 - €35,000 al año | Variado                         |
+| Analista Programador        | Análisis y desarrollo de sistemas          | €25,000 - €45,000 al año | Variado                         |
+| Administrador de Sistemas   | Mantenimiento y gestión de sistemas       | €25,000 - €45,000 al año | Variado                         |
+| Consultor IT                | Asesoramiento en soluciones tecnológicas   | €30,000 - €50,000 al año | Variado                         |
+
+La cantidad de personas trabajando después de completar el Grado Superior en Desarrollo de Aplicaciones Multiplataforma puede variar según la demanda laboral en un momento y lugar específicos, así como también dependiendo de la capacidad individual para encontrar oportunidades laborales.

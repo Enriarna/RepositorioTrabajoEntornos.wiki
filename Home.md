@@ -35,4 +35,31 @@ Por lo general, se requiere tener el título de Bachillerato o equivalente para 
 
 Debido a la creciente demanda de aplicaciones y software en todas las áreas, los profesionales formados en DAM tienen buenas perspectivas laborales, ya que pueden adaptarse a diferentes entornos y necesidades tecnológicas.
 
-¿Te interesa algún aspecto en particular sobre el curso?
+¡Claro! El Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) es una formación integral que prepara a los estudiantes para convertirse en profesionales del desarrollo de software y aplicaciones para diferentes dispositivos y plataformas.
+
+### Enfoque técnico:
+
+- **Programación avanzada:** Se profundiza en varios lenguajes de programación como Java, C#, JavaScript, Python, entre otros. Esto incluye el dominio de estructuras de datos, algoritmos y buenas prácticas de programación.
+  
+- **Desarrollo de aplicaciones móviles:** A través de entornos como Android Studio para Android o Xcode para iOS, se aprende a crear aplicaciones nativas y multiplataforma, aprovechando las características específicas de cada sistema operativo.
+  
+- **Desarrollo web:** Se cubren tecnologías front-end (HTML, CSS, JavaScript) y se exploran frameworks modernos como React, Angular o Vue.js para la creación de aplicaciones web dinámicas.
+
+- **Bases de datos:** Se estudia el diseño, implementación y gestión de bases de datos relacionales y no relacionales, así como la optimización y consulta de datos a través de lenguajes como SQL.
+
+### Proyecto final y prácticas:
+
+Un componente esencial del programa es el proyecto final, donde los estudiantes aplican todos sus conocimientos en la creación de una aplicación real. Además, suelen realizar prácticas en empresas del sector, lo que les brinda experiencia práctica y les permite familiarizarse con el entorno laboral.
+
+### Actualización constante:
+
+Debido a la rápida evolución tecnológica, este curso se enfoca en enseñar habilidades que se adaptan a los cambios del mercado. Los alumnos aprenden a ser autodidactas y a mantenerse actualizados en un campo que evoluciona constantemente.
+
+### Competencias transversales:
+
+Además de las habilidades técnicas, se hace hincapié en competencias como trabajo en equipo, gestión de proyectos, resolución de problemas y comunicación efectiva. Estas habilidades son fundamentales en el mundo laboral y se desarrollan a lo largo del curso.
+
+### Oportunidades laborales:
+
+Los graduados en DAM tienen acceso a un amplio espectro de oportunidades laborales, desde trabajar como desarrolladores de software en empresas de tecnología hasta emprender su propio camino como freelance. La demanda de profesionales capacitados en desarrollo de aplicaciones sigue en aumento, lo que garantiza oportunidades en el mercado laboral.
+
